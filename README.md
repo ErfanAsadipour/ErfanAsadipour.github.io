@@ -48,7 +48,7 @@
 
 <p style= "margin-left: 10px; margin-right: 10px"> Postdoctoral Experiences:   </p>
   <ul style="line-height:150%; margin-left: 10px; margin-right:10px">
-    <li>  <a href="https://mse.ucf.edu/yuxunren/pi/" target="_blank"> Jurca Laboratory </a>, University of Central Florida, USA, <b> 2027- </b> <br> PIs: Prof. Titel Jurca, Prof. John Gordon </li>
+    <li>  <a href="https://sciences.ucf.edu/chemistry/jurcalab/" target="_blank"> Jurca Laboratory </a>, University of Central Florida, USA, <b> 2027- </b> <br> PIs: Prof. Titel Jurca, Prof. John Gordon </li>
   <li>  <a href="https://mse.ucf.edu/yuxunren/pi/" target="_blank"> Autonomous Electrochemical System Laboratory </a>, University of Central Florida, USA, <b> 2026-2026 </b> <br> PI: Prof. Yuxun Ren </li> 
   <li>  <a href="https://energyresearch.ucf.edu/" target="_blank"> Florida Solar Energy Center </a> and <a href="https://m2x.energy/" target="_blank"> M2X Energy Inc. </a>, University of Central Florida, USA, <b> 2025-2026 </b> <br> PI: Prof. James Fenton </li> 
   </ul>
