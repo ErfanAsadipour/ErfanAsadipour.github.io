@@ -44,11 +44,12 @@
 
 <h2> Background and Research Interests </h2>
 
-<p style= "margin-left: 10px; margin-right: 10px"> Welcome to my homepage! I am a passionate electrochemical and device engineering researcher with experience in developing polymeric and composite materials, reactor and process modeling, and device diagnostics for advanced electrochemical energy systems that enable a sustainable and clean-energy future, such as redox flow batteries, sodium-ion batteries, and unitized regenerative fuel cells.  I am particularly interested in integrating physics-based models with cutting-edge material and electrochemical characterizations to design and develop components for electrochemical devices. Currently, I am expanding my expertise to electrochemical device diagnostics and diagnostics-informed component design using neural network models.  </p>
+<p style= "margin-left: 10px; margin-right: 10px"> Welcome to my homepage! I am a passionate electrochemical, reactor, and process engineering researcher with experience in developing polymeric and composite materials, reactor and process modeling, and device diagnostics for advanced electrochemical energy systems that enable a sustainable and clean-energy future, such as redox flow batteries, sodium-ion batteries, and unitized regenerative fuel cells.  I am particularly interested in integrating physics-based models with cutting-edge material and electrochemical characterizations to design and develop components for electrochemical devices. Currently, I am expanding my expertise to electrochemical device diagnostics and diagnostics-informed component design using neural network models.  </p>
 
 <p style= "margin-left: 10px; margin-right: 10px"> Postdoctoral Experiences:   </p>
   <ul style="line-height:150%; margin-left: 10px; margin-right:10px">
-  <li>  <a href="https://mse.ucf.edu/yuxunren/pi/" target="_blank"> Autonomous Electrochemical System Laboratory </a>, University of Central Florida, USA, <b> 2026- </b> <br> PI: Prof. Yuxun Ren </li> 
+    <li>  <a href="https://mse.ucf.edu/yuxunren/pi/" target="_blank"> Jurca Laboratory </a>, University of Central Florida, USA, <b> 2027- </b> <br> PIs: Prof. Titel Jurca, Prof. John Gordon </li>
+  <li>  <a href="https://mse.ucf.edu/yuxunren/pi/" target="_blank"> Autonomous Electrochemical System Laboratory </a>, University of Central Florida, USA, <b> 2026-2026 </b> <br> PI: Prof. Yuxun Ren </li> 
   <li>  <a href="https://energyresearch.ucf.edu/" target="_blank"> Florida Solar Energy Center </a> and <a href="https://m2x.energy/" target="_blank"> M2X Energy Inc. </a>, University of Central Florida, USA, <b> 2025-2026 </b> <br> PI: Prof. James Fenton </li> 
   </ul>
 
