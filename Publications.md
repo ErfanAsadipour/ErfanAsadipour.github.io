@@ -20,7 +20,7 @@
 
 
 <h2> Peer-Reviewed Publications </h2>
-<ol reversed style="line-height:150%;" >
+<ol class="photo-list" reversed style="line-height:150%;" >
   <li> Asadipour, E., Ramani, V. (2026) <a href="https://doi.org/10.1088/2631-6331/aeb4fe" target="_blank"> Conductive Polymer Composites in Electrochemical Flow Reactors: The Role of Carbonous Filler Morphology</a>, <em> Functional Composites and Structures </em>, 8, 045002 </li>
  <li> Asadipour, E., Ramani, V. (2025) <a href="https://doi.org/10.1021/acsaem.5c00322" target="_blank"> Morphology Control of Immiscible Polymer-Blended Anion-Exchange Membranes</a>, <em> ACS Applied Energy Materials </em> 8(7) 4681–4687  </li>
 <li> Asadipour, E., Sahadevan, S.A., Ramani, V. (2025) <a href="https://doi.org/10.1016/j.memsci.2025.123696" target="_blank"> Polymer-Blended and Reinforced Anion-Exchange Membranes for Methanesulfonic Acid-Based Titanium-Cerium Redox Flow Batteries</a>, <em> Journal of Membrane Science </em> 718, 123696 </li>
