@@ -22,14 +22,20 @@
 <li> Indian Chemical Engineer </li>
 </ul>
 
-<h2> Affiliations and Service</h2>
+<h2> Affiliations</h2>
 <ul style="line-height:150%" >
- <li> Co-Organizing Symposium for IEE&E Division, <em> 251st & 252nd ECS Meetings </em></li>
-  <li> Served as a Co-Chair for IEE&E Sessions, <em> 248th ECS Meeting </em></li>
-  <li> Served as a Judge, <em> 2026 Student Scholar Symposium, University of Central Florida </em></li>
   <li> Electrochemical Society (ECS), Membership </li>
   <li> American Institute of Chemical Engineers (AIChE), Membership </li>
 </ul>
+
+<h2> Service</h2>
+<ul style="line-height:150%" >
+  <li> <b>252nd ECS Meeting </b>(October 17–21, 2027; Detroit, MI): Co-Organizer of the Following Symposiums in IEE&E division: <br> Z02- Electrochemical Recovery, Recycling, and Sustainability of Critical and Value Added Materials 4 <br> F05- Industrial Electrochemistry, Industrial Process Electrification, and Integration with the Grid 2
+    <li> <b>251st ECS Meeting </b>(May 30–June 3, 2027; Washington D.C.): Co-Organizer of the Following Symposium in IEE&E division: <br> F03- Electrochemical Science and Engineering for Liquid Energy and Hydrogen Carriers
+  <li> <b>248th ECS Meeting </b>(October 12-16, 2025; Chicago, IL): Co-Chair of the Following Sessions in IEE&E division: <br> F05- Industrial Electrochemistry, Industrial Process Electrification, and Integration with the Grid 3 <br> F01- Electrochemical Capture and Conversion of CO2
+    <li> <b>2026 Student Scholar Symposium, University of Central Florida </b>: Served as a Judge for Materials Science and Engineering Posters
+</ul>
+
 
 </body>
 </html>
